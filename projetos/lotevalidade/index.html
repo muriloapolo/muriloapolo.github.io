@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Gerador profissional de lote e validade a partir de códigos de 40 caracteres." />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Lote e Validade | Gerador</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Cpath d='M18 14v36M27 14v36M34 14v36M43 14v36M50 14v36' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Lote e Validade - início">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span><strong>Lote &amp; Validade</strong><small>Gerador operacional</small></span>
+    </a>
+    <button class="theme-button" id="themeButton" type="button" aria-label="Alternar tema">
+      <span id="themeIcon" aria-hidden="true">☀</span><span id="themeLabel">Tema claro</span>
+    </button>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="pageTitle">
+      <p class="eyebrow">Leitura rápida · Agrupamento automático</p>
+      <h1 id="pageTitle">Lote e validade,<br /><span>sem retrabalho.</span></h1>
+      <p class="hero-copy">Cole ou leia um ou mais códigos de 40 caracteres. O sistema identifica o produto, agrupa lote e validade e prepara o texto para copiar.</p>
+      <div class="hero-stats" aria-label="Resumo da leitura">
+        <div><strong id="statCodes">0</strong><span>códigos lidos</span></div>
+        <div><strong id="statProducts">0</strong><span>produtos</span></div>
+        <div><strong id="statUnits">0</strong><span>unidades</span></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="formTitle">
+      <div class="panel-heading">
+        <div>
+          <p class="step">01 · Entrada</p>
+          <h2 id="formTitle">Insira o código</h2>
+        </div>
+        <span class="status-pill"><span aria-hidden="true"></span> Pronto para leitura</span>
+      </div>
+
+      <form id="codeForm" novalidate>
+        <label for="codeBar">Código de barras</label>
+        <div class="input-wrap">
+          <span class="barcode-icon" aria-hidden="true"></span>
+          <input id="codeBar" name="codeBar" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Cole o código aqui e pressione Enter" aria-describedby="codeHelp codeError" />
+          <span class="char-count" id="charCount">0 / 40</span>
+        </div>
+        <div class="field-meta">
+          <p id="codeHelp">Cada código deve ter exatamente 40 caracteres. Você pode colar vários de uma vez.</p>
+          <button class="text-button" id="exampleButton" type="button">Usar exemplo</button>
+        </div>
+        <p class="error" id="codeError" role="alert" hidden></p>
+        <button class="primary-button" type="submit">Processar código <span aria-hidden="true">→</span></button>
+      </form>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <div class="result-heading">
+        <div>
+          <p class="step">02 · Resultado</p>
+          <h2>Texto gerado</h2>
+        </div>
+        <span class="result-state" id="resultState">Aguardando leitura</span>
+      </div>
+
+      <output class="result" id="resultado" aria-live="polite">
+        <span class="empty-state">O resultado aparecerá aqui após a primeira leitura.</span>
+      </output>
+
+      <div class="actions">
+        <button class="action-button copy" id="copyClipboard" type="button" disabled>
+          <span aria-hidden="true">⧉</span> Copiar resultado
+        </button>
+        <button class="action-button clear" id="clearClipboard" type="button" disabled>
+          <span aria-hidden="true">↺</span> Limpar tudo
+        </button>
+      </div>
+      <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Todos os direitos reservados a Murilo Apolonio ©</span>
+    <span>Processamento local no navegador</span>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
