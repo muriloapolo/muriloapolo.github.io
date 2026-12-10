@@ -1,313 +1,153 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portifólio</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="./assets/css/mainStyle.css" />
-    <link rel="stylesheet" href="./assets/css/response.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Murilo Apolonio: Administração de Empresas, ADS, Java e Spring Boot.">
+  <title>Murilo Apolonio — Portfólio</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
 </head>
-
 <body>
-    <!-- /* início container principal*/ -->
-    <div class="container">
-        <!-- /* header menu principal navegação*/ -->
-        <header id="header-menu" class="header">
-            <a id="logo" href="#"><img class="logo" src="./assets/img/logo/logo.png" width="250px" alt=""><span
-                    style="display: none;"> Murilo Apolonio </span></a>
-            <nav id="nav">
-                <button aria-label="Abrir menu" id="btnMobile">
-                    <span id="hamburger" aria-controls="menu" aria-haspopup="true" aria-expanded="false"
-                        role="button"></span>
-                </button>
-                <ul id="menu" role="menu">
-                    <li>
-                        <a href="">Home</a>
-                    </li>
-                    <li>
-                        <a href="./pages/contato.html">Contato</a>
-                    </li>
-                    <li>
-                        <a href="./pages/portifolio.html">Portifólio</a>
-                    </li>
-                    <li>
-                        <a href="./pages/sobre.html">Sobre</a>
-                    </li>
-                </ul>
-            </nav>
-        </header>
-        <!-- /* fim menu principal navegação*/  -->
-        <!-- /* conteúdo principal*/ -->
-        <main class="main-section">
-            <!-- Info texto -->
-            <div class="info-section">
-                <h1>Olá, meu nome é Murilo Apolonio</h1>
-                <p class="info-id-principal">Eu sou
-                    <span id="complemento">Desenvolvedor Front-End</span>
-                    <!-- Apenas quando o Js não funcionar -->
-                </p>
-                <p class="info-id-texto">
-                    Sou baiano, moro em
-                    <span id="info-cidade">Salvador-Ba</span>, eu
-                    desenvolvo Web Sites para ajudar a tirar sua ideia do papel e divulgá-la
-                    para o mundo, ou, para mostrar ao mundo todo o potencial que o seu
-                    produto/negócio tem.
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-                </p>
-            </div>
-            <div class="ilustr-section">
-                <img src="./assets/img/programmer.png" alt="icon-programmer" />
-            </div>
-            <div class="contato-section">
-                <h3>Me encontre por aqui</h3>
-                <ul class="info-redes-sociais">
-                    <li>
-                        <a href="https://github.com/muriloapolo">
-                            <i class="fa-brands fa-github"></i> Github
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.linkedin.com/in/muriloapolonio/">
-                            <i class="fa-brands fa-linkedin"></i> Linkedin
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://twitter.com/muriloapolo">
-                            <i class="fa-brands fa-square-twitter"></i> Twitter
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://www.instagram.com/muriloapolo/">
-                            <i class="fa-brands fa-square-instagram"></i> Instagram
-                        </a>
-                    </li>
-                </ul>
-            </div>
+  <div class="layout">
+    <header class="intro">
+      <div class="intro-content">
+        <p class="location">Salvador — BA</p>
+        <h1>Murilo<br>Apolonio</h1>
+        <p class="headline">Administração de Empresas + ADS</p>
+        <p class="focus">Foco de estudo em Java e Spring Boot. Apaixonado por games e tecnologia.</p>
 
-        </main>
-        <!-- /*fim conteúdo principal */  -->
-        <!-- /* seção de portifólio com demonstrações */ -->
-        <section class="portifolio-section">
-            <div class="port-header">
-                <h1>Projetos</h1>
-            </div>
-            <!-- Inicio card -->
-            <div class="card-0">
-                <div class="card">
-                    <div class="portifolio-card-header">
-                        <img src="./assets/img/portif-img/sitenutri-j-01/nutri-home-desktop.jpg"
-                            alt="imagem projeto site nutricionista" />
-                    </div>
-                    <div class="portifolio-card-texto">
-                        <h3>nutricionista</h3>
-                        <p>Projeto personalizado para atender a uma profissional da área de nutrição com HTML, CSS, JS.
-                        </p>
-                    </div>
-                    <div class="portifolio-card-buttons">
-                        <a class="portifolio-btn-gh">github</a>
-                        <a class="portifolio-btn-live">Preview</a>
-                    </div>
-                </div>
-            </div>
-            <!-- fim card -->
-            <!-- Inicio card -->
-            <div class="card-1">
-                <div class="card">
-                    <div class="portifolio-card-header">
-                        <img src="./assets/img/generico.jpg" alt="imagem projeto
-                  descrição" />
-                    </div>
-                    <div class="portifolio-card-texto">
-                        <h3>nome temporário</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil
-                            dignissimos dolorum assumenda inventore accusantium rerum
-                            maiores iure cupiditate iste eaque cumque nam placeat
-                            laudantium, harum natus dicta.</p>
-                    </div>
-                    <div class="portifolio-card-buttons">
-                        <a class="portifolio-btn-gh">github</a>
-                        <a class="portifolio-btn-live">Preview</a>
-                    </div>
-                </div>
-            </div>
-            <!-- fim card -->
-            <!-- Inicio card -->
-            <div class="card-2">
-                <div class="card">
-                    <div class="portifolio-card-header">
-                        <img src="./assets/img/generico.jpg" alt="imagem projeto
-                  descrição" />
-                    </div>
-                    <div class="portifolio-card-texto">
-                        <h3>nome temporário</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil
-                            dignissimos dolorum assumenda inventore accusantium rerum
-                            maiores iure cupiditate iste eaque cumque nam placeat
-                            laudantium, harum natus dicta.</p>
-                    </div>
-                    <div class="portifolio-card-buttons">
-                        <a class="portifolio-btn-gh">github</a>
-                        <a class="portifolio-btn-live">Preview</a>
-                    </div>
-                </div>
-            </div>
-            <!-- fim card -->
-            <!-- início card -->
-            <div class="card-3 ">
-                <div class="card">
-                    <div class="portifolio-card-header">
-                        <img src="./assets/img/generico.jpg" alt="imagem projeto
-                  descrição" />
-                    </div>
-                    <div class="portifolio-card-texto">
-                        <h3>nome temporário</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil
-                            dignissimos dolorum assumenda inventore accusantium rerum
-                            maiores iure cupiditate iste eaque cumque nam placeat
-                            laudantium, harum natus dicta.</p>
-                    </div>
-                    <div class="portifolio-card-buttons">
-                        <a class="portifolio-btn-gh">github</a>
-                        <a class="portifolio-btn-live">Preview</a>
-                    </div>
-                </div>
-            </div>
-            <!-- fim card -->
-            <div class="btn-ver-mais">
-                <a class="link-btn-ver-mais" href="">Ver mais
-                    <i class="fa-solid fa-plus"></i>
-                </a>
-            </div>
+        <nav class="nav" aria-label="Seções do portfólio">
+          <a href="#sobre">Sobre</a>
+          <a href="#trajetoria">Trajetória</a>
+          <a href="#projetos">Projetos selecionados</a>
+          <a href="#contato">Contato</a>
+        </nav>
 
-        </section>
-        <!-- /* Fim portifólio demo*/  -->
-        <!-- /* Galeria com projetos e clientes  */ -->
-        <section class="lang-section">
-            <h1>Tecnologias</h1>
-            <div class="container-lang">
-                <div class="lang-1">
-                    <i class="fa-brands fa-node"></i>
-                </div>
-                <div class="lang-2">
-                    <i class="fa-brands fa-php"></i>
-                </div>
-                <div class="lang-3">
-                    <i class="fa-brands fa-java"></i>
-                </div>
-                <div class="lang-4">
-                    <i class="fa-brands fa-html5"></i>
-                </div>
-                <div class="lang-5">
-                    <i class="fa-brands fa-css3-alt"></i>
-                </div>
-                <div class="lang-6">
-                    <i class="fa-brands fa-square-js"></i>
-                </div>
-                <div class="lang-7">
-                    <i class="fa-brands fa-git"></i>
-                </div>
-                <div class="lang-8">
-                    <i class="fa-brands fa-bootstrap"></i>
-                </div>
-                <div class="lang-9">
-                    <i class="fa-brands fa-vuejs"></i>
-                </div>
-                <div class="lang-10">
-                    <i class="fa-solid fa-c"></i>
-                </div>
-                <div class="lang-11">
-                    <i class="fa-brands fa-golang"></i>
-                </div>
-                <div class="lang-12">
-                    <i class="fa-brands fa-angular"></i>
-                </div>
-            </div>
-        </section>
-        <!-- /* fim galeria tecnologias*/  -->
-        <!-- /*parceiros*/ -->
-        <section class="carousel-section">
-            <h1>Parceirias</h1>
-            <!-- Slider main container -->
-            <div class="swiper">
-                <!-- Additional required wrapper -->
-                <div class="swiper-wrapper">
-                    <!-- Slides -->
-                    <div class="swiper-slide"><img src="./assets/img/generico.jpg" alt="generico"> </div>
-                    <div class="swiper-slide"><img src="./assets/img/generico.jpg" alt="generico"></div>
-                    <div class="swiper-slide"><img src="./assets/img/generico.jpg" alt="generico"></div>
-                </div>
-                <!-- If we need pagination -->
-                <!-- <div class="swiper-pagination"></div> -->
+        <div class="intro-links">
+          <a href="https://github.com/muriloapolo" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.instagram.com/muriloapolo/" target="_blank" rel="noreferrer">Instagram ↗</a>
+        </div>
+      </div>
+    </header>
 
-                <!-- If we need navigation buttons -->
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-button-next"></div>
+    <main id="conteudo" class="content">
+      <section id="sobre" class="section" aria-labelledby="sobre-titulo">
+        <h2 id="sobre-titulo">Sobre</h2>
+        <p>
+          Tenho formação em Administração de Empresas e estou finalizando Análise e
+          Desenvolvimento de Sistemas na Unijorge. Essa combinação me ajuda a enxergar
+          tecnologia também pelo lado do processo, da organização e do problema que
+          precisa ser resolvido.
+        </p>
+        <p>
+          Meu foco atual é fortalecer os fundamentos de Java e evoluir para o
+          desenvolvimento backend com Spring Boot, APIs REST e boas práticas de
+          engenharia de software. Um commit de cada vez, sem pressa e sem desistir.
+        </p>
 
-                <!-- If we need scrollbar -->
-                <!-- <div class="swiper-scrollbar"></div> -->
-            </div>
+        <h3>Tecnologias e estudos</h3>
+        <ul class="tech-list">
+          <li>Java</li>
+          <li>Spring Boot</li>
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+          <li>Vue.js</li>
+          <li>Node.js</li>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>Git e GitHub</li>
+        </ul>
+      </section>
 
+      <section id="trajetoria" class="section" aria-labelledby="trajetoria-titulo">
+        <h2 id="trajetoria-titulo">Trajetória</h2>
 
-        </section>
-        <!-- /* Rodapé principal*/ -->
-        <footer class="footer">
-            <div class="rodape-simples-geral">
-                <div class="menu-footer">
-                    <ul class="left-menu-footer">
-                        <li>
-                            <a href="#index.html">Home</a>
-                        </li>
-                        <li>
-                            <a href="#index.html">Contato</a>
-                        </li>
-                        <li>
-                            <a href="#index.html">Portifólio</a>
-                        </li>
-                        <li>
-                            <a href="#index.html">Sobre</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="direitos-footer">
-                    <p>
-                        <span id="ano-atual-footer">2022</span> Desenvolvido por
-                        <span>Murilo Apolonio &copy;</span>
-                    </p>
-                </div>
-                <div class="redes-footer">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/muriloapolo">
-                                <i class="fa-brands fa-github"></i><span class="no_css">Github</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/muriloapolonio/">
-                                <i class="fa-brands fa-linkedin"></i><span class="no_css">Linkedin</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://twitter.com/muriloapolo">
-                                <i class="fa-brands fa-square-twitter"></i><span class="no_css">Twitter</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.instagram.com/muriloapolo/">
-                                <i class="fa-brands fa-square-instagram"></i> <span class="no_css">Instagram</span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </footer>
-        <!-- /* Fim Rodapé*/ -->
-    </div>
-    <!-- /* fim container principal */ -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
-    <script src="./assets/js/mainScript.js"></script>
+        <div class="timeline-item">
+          <p class="timeline-label">Agora</p>
+          <div>
+            <h3>ADS na Unijorge</h3>
+            <p>Finalizando a formação em Análise e Desenvolvimento de Sistemas, com foco em backend Java.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <p class="timeline-label">Base</p>
+          <div>
+            <h3>Administração de Empresas</h3>
+            <p>Formação que sustenta minha visão de negócio, organização e processos.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <p class="timeline-label">Prática</p>
+          <div>
+            <h3>Projetos e estudos contínuos</h3>
+            <p>Projetos acadêmicos e pessoais para transformar estudo em código real e apresentável.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projetos" class="section" aria-labelledby="projetos-titulo">
+        <h2 id="projetos-titulo">Projetos selecionados</h2>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/muriloapolo/api-backend-unijorge-cursos-cadastros" target="_blank" rel="noreferrer">API Backend Unijorge ↗</a></h3>
+            <p>API que retorna cursos da faculdade e recebe cadastros de alunos.</p>
+          </div>
+          <p class="project-tech">TypeScript · API</p>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/muriloapolo/cadastro-alunos-unijorge-backend1" target="_blank" rel="noreferrer">Cadastro de Alunos Unijorge ↗</a></h3>
+            <p>Cadastro de alunos e cursos integrado a uma API.</p>
+          </div>
+          <p class="project-tech">Vue.js · API</p>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/muriloapolo/frontend-login-unijorge" target="_blank" rel="noreferrer">Frontend Login Unijorge ↗</a></h3>
+            <p>Interface de login desenvolvida como projeto acadêmico.</p>
+          </div>
+          <p class="project-tech">Vue.js</p>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/muriloapolo/bar_code_app" target="_blank" rel="noreferrer">Bar Code App ↗</a></h3>
+            <p>Aplicação que gera descrições a partir da leitura de QR Code e código de barras.</p>
+          </div>
+          <p class="project-tech">JavaScript</p>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/muriloapolo/modernview" target="_blank" rel="noreferrer">ModernView ↗</a></h3>
+            <p>Aplicativo local para sortear episódios da série Modern Family.</p>
+          </div>
+          <p class="project-tech">HTML · CSS · JavaScript</p>
+        </article>
+      </section>
+
+      <section id="contato" class="section contact" aria-labelledby="contato-titulo">
+        <h2 id="contato-titulo">Contato</h2>
+        <p>Você pode acompanhar meus projetos e estudos pelo GitHub ou falar comigo pelo Instagram.</p>
+        <div class="contact-links">
+          <a href="https://github.com/muriloapolo" target="_blank" rel="noreferrer">github.com/muriloapolo ↗</a>
+          <a href="https://www.instagram.com/muriloapolo/" target="_blank" rel="noreferrer">@muriloapolo ↗</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="ano">2026</span> Murilo Apolonio</p>
+        <p>Feito com HTML, CSS e JavaScript.</p>
+      </footer>
+    </main>
+  </div>
 </body>
-
 </html>
