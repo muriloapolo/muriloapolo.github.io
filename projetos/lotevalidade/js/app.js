@@ -8,8 +8,6 @@ import {
   summarizeInventory,
 } from "./domain.js";
 
-const EXAMPLE_CODE = "160889971735420172512093050010028544549Z";
-
 const elements = {
   form: document.querySelector("#codeForm"),
   input: document.querySelector("#codeBar"),
@@ -19,7 +17,6 @@ const elements = {
   resultState: document.querySelector("#resultState"),
   copyButton: document.querySelector("#copyClipboard"),
   clearButton: document.querySelector("#clearClipboard"),
-  exampleButton: document.querySelector("#exampleButton"),
   toast: document.querySelector("#toast"),
   themeButton: document.querySelector("#themeButton"),
   themeIcon: document.querySelector("#themeIcon"),
@@ -152,13 +149,6 @@ elements.input.addEventListener("input", () => {
   render();
 });
 
-elements.exampleButton.addEventListener("click", () => {
-  elements.input.value = EXAMPLE_CODE;
-  clearError();
-  updateCharCount();
-  elements.input.focus();
-});
-
 elements.copyButton.addEventListener("click", copyResult);
 elements.clearButton.addEventListener("click", clearAll);
 elements.themeButton.addEventListener("click", () => {
@@ -169,10 +159,5 @@ elements.themeButton.addEventListener("click", () => {
 initializeTheme();
 updateCharCount();
 render();
-
-if (new URLSearchParams(window.location.search).has("demo")) {
-  elements.input.value = EXAMPLE_CODE;
-  processCodes();
-}
 
 elements.input.focus();
