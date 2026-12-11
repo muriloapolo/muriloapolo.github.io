@@ -1,9 +1,9 @@
 :root {
-  --background: #f7f5f0;
-  --text: #171717;
-  --muted: #5f5f5a;
-  --line: #d8d3c8;
-  --accent: #176b63;
+  --background: #101619;
+  --text: #e8ecea;
+  --muted: #9fb0aa;
+  --line: #2a3438;
+  --accent: #7fb3a3;
   --max-width: 1180px;
 }
 
@@ -164,7 +164,7 @@ h3 {
 .section > p {
   max-width: 68ch;
   margin: 0 0 20px;
-  color: #343431;
+  color: #c7d2cd;
 }
 
 .section > h3 {
