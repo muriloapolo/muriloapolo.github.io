@@ -135,3 +135,66 @@ footer{
   footer{flex-direction:column;gap:5px;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* A página ocupa exatamente a área visível da janela: sem rolagem da página,
+   sem estourar largura ou altura. Só o resultado rola por dentro, se precisar. */
+html{height:100%}
+body{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.topbar{flex:none;padding:clamp(14px,2.5vh,26px) 0}
+.shell{
+  flex:1;min-height:0;align-items:stretch;
+  grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  padding:clamp(16px,3vh,40px) 0 clamp(12px,2vh,28px);
+}
+.hero{min-width:0;align-self:center}
+.hero h1{font-size:clamp(3rem,min(7vw,11vh),6.4rem)}
+.panel{display:flex;flex-direction:column;min-height:0;max-height:100%;overflow:hidden}
+.panel-heading,.result-heading,form,.divider,.actions,.toast{flex:none}
+.result{flex:1 1 auto;min-height:72px;overflow:auto}
+.divider{margin:clamp(18px,3vh,34px) 0}
+footer{flex:none;padding-bottom:clamp(10px,2vh,28px)}
+
+@media(max-width:900px){
+  .shell{grid-template-rows:auto minmax(0,1fr);gap:18px;padding-top:10px}
+  .hero{align-self:start}
+  .hero h1{margin:10px 0 12px;font-size:clamp(2.2rem,10vw,3.6rem)}
+  .hero-copy{font-size:.95rem;line-height:1.5}
+  .hero-stats{margin-top:16px}
+  .hero-stats div{padding:10px 14px}
+}
+@media(max-width:560px){
+  .topbar{padding:12px 0}
+  .brand-mark{width:38px;height:38px;padding:8px}
+  .shell{gap:14px;padding:8px 0 10px}
+  .eyebrow{font-size:.68rem}
+  .hero h1{font-size:2rem}
+  .hero-copy{font-size:.88rem;line-height:1.45}
+  .hero-stats{gap:8px;margin-top:12px}
+  .hero-stats div{padding:8px 10px}
+  .hero-stats strong{font-size:1.1rem}
+  .panel{padding:16px}
+  .panel h2{font-size:1.25rem}
+  form{margin-top:16px}
+  .input-wrap input{min-height:52px}
+  .primary-button{min-height:48px;margin-top:14px}
+  .divider{margin:16px 0}
+  .result{min-height:56px;margin-top:12px;padding:14px}
+  .actions{flex-direction:row}
+  .action-button{width:auto;min-height:46px;padding:0 10px;font-size:.9rem}
+  footer{flex-direction:row;font-size:.72rem;padding-bottom:10px}
+}
+@media(max-height:700px) and (min-width:901px){
+  .hero h1{font-size:3.4rem;margin:12px 0 14px}
+  .hero-copy{line-height:1.55}
+  .hero-stats{margin-top:22px}
+  .panel{padding:24px}
+  form{margin-top:18px}
+  .input-wrap input{min-height:54px}
+  .primary-button{min-height:48px;margin-top:14px}
+}
+@media(max-height:560px){
+  .hero-copy,.hero-stats{display:none}
+  .hero h1{font-size:1.8rem;margin:8px 0 0}
+  .shell{gap:10px;padding-top:6px}
+  footer{display:none}
+}
