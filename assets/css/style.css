@@ -238,7 +238,8 @@ h3 {
 }
 
 .project-tech {
-  white-space: nowrap;
+  max-width: 220px;
+  text-align: right;
   font-size: 0.92rem;
 }
 
